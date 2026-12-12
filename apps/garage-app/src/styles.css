@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Garage Desk accent — workshop green */
+@theme {
+  --color-garage-50: #ecfdf5;
+  --color-garage-100: #d1fae5;
+  --color-garage-500: #059669;
+  --color-garage-600: #047857;
+  --color-garage-700: #065f46;
+}

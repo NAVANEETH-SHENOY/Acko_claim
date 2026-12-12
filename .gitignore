@@ -1,0 +1,13 @@
+# Secrets — keys NEVER get committed (brief rule: repo is public)
+backend/.env
+
+# Runtime artifacts
+backend/claimdesk.db
+backend/uploads/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/

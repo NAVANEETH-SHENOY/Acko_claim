@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Customer app accent — calm, reassuring blue (distinct from ops amber) */
+@theme {
+  --color-brand-50: #eef5ff;
+  --color-brand-100: #d9e8ff;
+  --color-brand-500: #2f6fd0;
+  --color-brand-600: #2359ad;
+  --color-brand-700: #1c4689;
+}

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Ops app accent — dense, focused amber (distinct from customer blue) */
+@theme {
+  --color-ops-50: #fff8eb;
+  --color-ops-100: #feefc7;
+  --color-ops-500: #d97706;
+  --color-ops-600: #b45309;
+  --color-ops-700: #92400e;
+}
